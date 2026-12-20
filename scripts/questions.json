@@ -1,0 +1,53 @@
+[
+  {
+    "topic": "Philosophy",
+    "questions": [
+      {"question": "Who wrote \"The Republic\", a dialogue about justice and the ideal state?", "choices": ["Aristotle", "Socrates", "Plato", "Epicurus"], "answer": "C", "hint": "He founded the Academy in Athens."},
+      {"question": "Which philosopher wrote \"I think, therefore I am\"?", "choices": ["René Descartes", "John Locke", "Baruch Spinoza", "David Hume"], "answer": "A", "hint": "The Cartesian coordinate system is named after him."},
+      {"question": "Which ancient Greek philosopher was sentenced to death in Athens and drank hemlock?", "choices": ["Plato", "Socrates", "Diogenes", "Pythagoras"], "answer": "B", "hint": "He wrote nothing down; we know him mostly through his student Plato's dialogues."},
+      {"question": "Which philosopher was the tutor of Alexander the Great?", "choices": ["Plato", "Zeno of Citium", "Heraclitus", "Aristotle"], "answer": "D", "hint": "He founded the Lyceum in Athens."},
+      {"question": "Which philosopher declared that \"God is dead\"?", "choices": ["Søren Kierkegaard", "Friedrich Nietzsche", "Arthur Schopenhauer", "Jean-Paul Sartre"], "answer": "B", "hint": "He also wrote \"Thus Spoke Zarathustra\"."},
+      {"question": "Who wrote \"Leviathan\", which calls life in the state of nature \"solitary, poor, nasty, brutish, and short\"?", "choices": ["Thomas Hobbes", "John Locke", "Jean-Jacques Rousseau", "Niccolò Machiavelli"], "answer": "A", "hint": "He was an English philosopher who lived through the English Civil War."},
+      {"question": "Which philosopher proposed the \"categorical imperative\" as the basis of morality?", "choices": ["G. W. F. Hegel", "John Stuart Mill", "Immanuel Kant", "David Hume"], "answer": "C", "hint": "He also wrote the \"Critique of Pure Reason\"."},
+      {"question": "Which branch of philosophy studies the nature and limits of knowledge?", "choices": ["Ethics", "Metaphysics", "Aesthetics", "Epistemology"], "answer": "D", "hint": "It asks questions such as \"What makes a belief justified?\""},
+      {"question": "Whose teachings are collected in the \"Analects\"?", "choices": ["Laozi", "Mencius", "Confucius", "Sun Tzu"], "answer": "C", "hint": "His teachings stress respect for one's parents and ancestors."},
+      {"question": "Who wrote \"The Prince\", which argues that it is safer for a ruler to be feared than loved?", "choices": ["Thomas More", "Niccolò Machiavelli", "Dante Alighieri", "Erasmus"], "answer": "B", "hint": "He served the Republic of Florence as a diplomat."},
+      {"question": "Whose \"razor\" says that entities should not be multiplied beyond necessity?", "choices": ["William of Ockham", "Thomas Aquinas", "Duns Scotus", "Roger Bacon"], "answer": "A", "hint": "He was an English Franciscan friar of the 14th century."},
+      {"question": "Which existentialist philosopher wrote that \"existence precedes essence\"?", "choices": ["Albert Camus", "Simone de Beauvoir", "Martin Heidegger", "Jean-Paul Sartre"], "answer": "D", "hint": "He turned down the Nobel Prize in Literature in 1964."}
+    ]
+  },
+  {
+    "topic": "Literature",
+    "questions": [
+      {"question": "Who wrote \"Pride and Prejudice\"?", "choices": ["Charlotte Brontë", "Jane Austen", "George Eliot", "Mary Shelley"], "answer": "B", "hint": "She also wrote \"Emma\" and \"Sense and Sensibility\"."},
+      {"question": "In \"Moby-Dick\", what is the name of the captain who hunts the white whale?", "choices": ["Ishmael", "Starbuck", "Queequeg", "Ahab"], "answer": "D", "hint": "He shares his name with a wicked king of Israel in the Bible."},
+      {"question": "Which novel opens with \"It was a bright cold day in April, and the clocks were striking thirteen\"?", "choices": ["Brave New World", "Fahrenheit 451", "Nineteen Eighty-Four", "We"], "answer": "C", "hint": "Its author also wrote \"Animal Farm\"."},
+      {"question": "Which Shakespeare play features the characters Rosencrantz and Guildenstern?", "choices": ["Macbeth", "Hamlet", "Othello", "King Lear"], "answer": "B", "hint": "Its prince wonders whether \"to be, or not to be\"."},
+      {"question": "In \"The Hobbit\", which hobbit finds the One Ring?", "choices": ["Frodo Baggins", "Samwise Gamgee", "Peregrin Took", "Bilbo Baggins"], "answer": "D", "hint": "He later makes Frodo his heir."},
+      {"question": "Which author created the detective Hercule Poirot?", "choices": ["Agatha Christie", "Arthur Conan Doyle", "Dorothy L. Sayers", "Raymond Chandler"], "answer": "A", "hint": "She is often called the Queen of Crime."},
+      {"question": "In which country is Gabriel García Márquez's \"One Hundred Years of Solitude\" set?", "choices": ["Mexico", "Argentina", "Colombia", "Cuba"], "answer": "C", "hint": "The author was born there, in the town of Aracataca."},
+      {"question": "Which ancient Greek poet is credited with \"The Odyssey\"?", "choices": ["Virgil", "Homer", "Sophocles", "Ovid"], "answer": "B", "hint": "He is also credited with \"The Iliad\"."},
+      {"question": "In \"Pride and Prejudice\", what is Mr. Darcy's first name?", "choices": ["Fitzwilliam", "Edward", "Charles", "George"], "answer": "A", "hint": "It is also the surname of his cousin, the Colonel."},
+      {"question": "Which novel by Mary Shelley was first published in 1818?", "choices": ["Dracula", "The Vampyre", "The Castle of Otranto", "Frankenstein"], "answer": "D", "hint": "Its subtitle is \"The Modern Prometheus\"."},
+      {"question": "Which poet wrote \"The Raven\"?", "choices": ["Walt Whitman", "Edgar Allan Poe", "Emily Dickinson", "Robert Frost"], "answer": "B", "hint": "He also wrote \"The Tell-Tale Heart\"."},
+      {"question": "In \"To Kill a Mockingbird\", who is the lawyer father of Scout?", "choices": ["Atticus Finch", "Boo Radley", "Tom Robinson", "Jem Finch"], "answer": "A", "hint": "His surname is also the name of a small songbird."}
+    ]
+  },
+  {
+    "topic": "Psychology",
+    "questions": [
+      {"question": "Whose experiments with dogs led to the discovery of classical conditioning?", "choices": ["B. F. Skinner", "John B. Watson", "Ivan Pavlov", "Edward Thorndike"], "answer": "C", "hint": "He won the 1904 Nobel Prize in Physiology or Medicine for his work on digestion."},
+      {"question": "Who founded psychoanalysis?", "choices": ["Sigmund Freud", "Carl Jung", "Alfred Adler", "Wilhelm Wundt"], "answer": "A", "hint": "He wrote \"The Interpretation of Dreams\" in Vienna."},
+      {"question": "In Maslow's hierarchy of needs, which need is at the top of the pyramid?", "choices": ["Esteem", "Belonging", "Safety", "Self-actualization"], "answer": "D", "hint": "It means becoming everything one is capable of becoming."},
+      {"question": "Who ran the 1960s obedience experiments in which participants were told to give electric shocks to a stranger?", "choices": ["Philip Zimbardo", "Stanley Milgram", "Solomon Asch", "Albert Bandura"], "answer": "B", "hint": "He ran them at Yale University."},
+      {"question": "Which psychologist is known for the \"Bobo doll\" experiment on learning by watching others?", "choices": ["Albert Bandura", "Jean Piaget", "Lev Vygotsky", "Harry Harlow"], "answer": "A", "hint": "His social learning theory says that children imitate the adults they watch."},
+      {"question": "Which Swiss psychologist described four stages of cognitive development in children?", "choices": ["Erik Erikson", "Carl Jung", "Jean Piaget", "Lev Vygotsky"], "answer": "C", "hint": "The first stage is the sensorimotor stage."},
+      {"question": "What is the name for the tendency to favour information that supports what we already believe?", "choices": ["Hindsight bias", "Anchoring", "Confirmation bias", "The halo effect"], "answer": "C", "hint": "It is why many people follow only news sources that agree with them."},
+      {"question": "Which psychologist is best known for operant conditioning, in which rewards and punishments shape behaviour?", "choices": ["Ivan Pavlov", "Abraham Maslow", "Carl Rogers", "B. F. Skinner"], "answer": "D", "hint": "He built a chamber, named after him, in which rats pressed a lever for food."},
+      {"question": "In his famous 1956 paper, how many items did George Miller say short-term memory can hold, give or take two?", "choices": ["Three", "Five", "Seven", "Twelve"], "answer": "C", "hint": "The paper's title calls it \"the magical number\"."},
+      {"question": "Who led the Stanford Prison Experiment in 1971?", "choices": ["Philip Zimbardo", "Stanley Milgram", "Leon Festinger", "Elizabeth Loftus"], "answer": "A", "hint": "He later wrote \"The Lucifer Effect\" about it."},
+      {"question": "Which term did Leon Festinger coin for the discomfort of holding two conflicting beliefs?", "choices": ["Learned helplessness", "Cognitive dissonance", "Groupthink", "The bystander effect"], "answer": "B", "hint": "His book \"When Prophecy Fails\" followed a group whose prediction of the end of the world did not come true."},
+      {"question": "Which part of the brain is most closely linked with forming new long-term memories?", "choices": ["Cerebellum", "Amygdala", "Medulla", "Hippocampus"], "answer": "D", "hint": "Its name comes from the Greek for \"seahorse\", after its shape."}
+    ]
+  }
+]
